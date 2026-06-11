@@ -1,0 +1,20 @@
+body::before{ 
+    display: block;
+    content: "";
+    
+
+
+#boxes .card{
+    min-height: 200px;
+}
+
+#instructors .card{
+    min-height: 300px;
+}
+
+/* Breakpoint for media */
+@media(min-width: 768px){
+    .news-input{
+        width: 50%;
+    }
+}
